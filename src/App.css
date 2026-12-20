@@ -1,0 +1,94 @@
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+h1 {
+  margin: 0 0 4px;
+}
+
+.hint {
+  margin: 0 0 24px;
+  color: #666;
+}
+
+.chart {
+  /* Stop the browser from selecting text while you drag on the chart. */
+  user-select: none;
+  cursor: crosshair;
+}
+
+.panel {
+  margin-top: 24px;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.panel-header h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+table {
+  width: 100%;
+  margin-top: 12px;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+td.pass {
+  color: #2e9e5b;
+}
+
+td.fail {
+  color: #d64545;
+}
+
+.counts {
+  display: flex;
+  gap: 32px;
+  margin-top: 12px;
+}
+
+.count .number {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.count.pass .number {
+  color: #2e9e5b;
+}
+
+.count.fail .number {
+  color: #d64545;
+}
+
+.status {
+  margin: 24px 0;
+  padding: 16px;
+  border-radius: 8px;
+  background: #f5f5f5;
+}
+
+.status.error {
+  background: #fdeeee;
+  color: #a12f2f;
+}
+
+.status.error p {
+  margin: 0 0 8px;
+}
